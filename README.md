@@ -12,8 +12,8 @@ Supply chain teams need both **forward-looking risk/cost visibility** and **acti
 - **AI Agent & Ticketing Loop**: A **Copilot Studio** agent grounded on a **Fabric Data Agent** and the **Gold Semantic Model** to answer business questions, alongside a ticket/feedback write-back workflow.
 
 ## Visual Tour
-Add your screenshots from `assets/` here—for example:
-- **Fabric Task Flow:** `![Task Flow](assets/01-task-flow.png)`
+
+- **Fabric Task Flow:** ![Task Flow](assets/01-task-flow.png)
 - **Org App Portal & Audiences:** `![Org App Portal](assets/02-org-app-portal.png)`
 - **Business Report:** `![Business Report](assets/03-powerbi-business-overview.png)`
 - **Data Science Report — Tickets Triage:** `![Tickets Triage](assets/04-powerbi-tickets-triage.png)`
