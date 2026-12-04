@@ -14,7 +14,7 @@ Supply chain teams need both **forward-looking risk/cost visibility** and **acti
 ## Visual Tour
 
 - **Fabric Task Flow:** ![Task Flow](assets/01-task-flow.png)
-- **Fabric Task Flow:** ![Pipeline](assets/02-Pipeline-Orchestration.png)
+- **Pipeline & Orchestration:** ![Pipeline](assets/02-Pipeline-Orchestration.png)
 - **Org App Portal & Audiences:** ![Org App Portal](assets/03-org-app-portal.png)
 - **Business Report:** ![Business Report](assets/04-powerbi-business-overview.png)
 - **Data Science Report — Tickets Triage:** ![Tickets Triage](assets/05-powerbi-tickets-triage.png)
