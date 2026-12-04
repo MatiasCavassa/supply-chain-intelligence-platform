@@ -24,10 +24,11 @@ Supply chain teams need both **forward-looking risk/cost visibility** and **acti
 - **Static Baseline Dataset in v1**: Uses a static baseline dataset from Azure Blob Storage for full-refresh ingestion in this version, with simulated incremental/streaming batches planned as a next step.
 
 ## Repository Contents
+- `assets/` — Screenshots and diagrams supporting the documentation and walkthrough.
+- `dataflows/` — Dataflow Gen2 Power Query template (`.pqt`) and M script (`.pq`) for Bronze layer ingestion and schema standardization.
 - `notebooks/` — End-to-end Python notebooks for wrangling, EDA/hierarchies, feature engineering, AutoML scoring, and Star Schema/90-day simulation.
 - `sql/` — SQL scripts/stored procedures for ticket triage and write-back governance.
 - `docs/` — Step-by-step notes on environment setup, data modeling, and the Org App / Copilot Studio integration.
-- `assets/` — Screenshots and diagrams supporting the documentation and walkthrough.
 
 ## Future Enhancements
 - Simulate incremental and streaming ingestion batches into the pipeline.
