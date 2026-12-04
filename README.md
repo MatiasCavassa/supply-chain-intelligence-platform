@@ -14,9 +14,10 @@ Supply chain teams need both **forward-looking risk/cost visibility** and **acti
 ## Visual Tour
 
 - **Fabric Task Flow:** ![Task Flow](assets/01-task-flow.png)
-- **Org App Portal & Audiences:** ![Org App Portal](assets/02-org-app-portal.png)
-- **Business Report:** ![Business Report](assets/03-powerbi-business-overview.png)
-- **Data Science Report — Tickets Triage:** ![Tickets Triage](assets/04-powerbi-tickets-triage.png)
+- **Fabric Task Flow:** ![Pipeline](assets/02-Pipeline-Orchestration.png)
+- **Org App Portal & Audiences:** ![Org App Portal](assets/03-org-app-portal.png)
+- **Business Report:** ![Business Report](assets/04-powerbi-business-overview.png)
+- **Data Science Report — Tickets Triage:** ![Tickets Triage](assets/05-powerbi-tickets-triage.png)
 
 ## Key Architectural Decisions & Trade-Offs
 - **Dataflow Gen2 + Data Wrangler**: Dataflow Gen2 handles initial ingestion and structural standardization, while Data Wrangler inside a notebook supports interactive data profiling, cleansing, and reproducible Python code generation.
