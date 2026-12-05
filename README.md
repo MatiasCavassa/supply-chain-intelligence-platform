@@ -6,7 +6,7 @@ End-to-end supply chain analytics, predictive modeling, conversational BI, and e
 
 ## Solution Overview
 Supply chain teams need both **forward-looking risk/cost visibility** and **actionable follow-through**. This solution combines:
-- **Medallion Architecture (`Bronze` → `Silver` → `Gold` + `Governance Warehouse`)**: Staged ingestion via Dataflow Gen2, interactive cleansing and feature engineering via Data Wrangler in [`nb_silver_cleaning_and_wrangling.ipynb`](./notebooks/nb_silver_cleaning_and_wrangling.ipynb) (see [Silver Layer notes](./docs/silver-layer-wrangling.md)), hierarchy-driven Star Schema modeling, and a governance layer for ticket triage and feedback write-back.
+- **Medallion Architecture (`Bronze` → `Silver` → `Gold` + `Governance Warehouse`)**: Staged ingestion via Dataflow Gen2, interactive cleansing and feature engineering via Data Wrangler in [`nb_silver_cleaning_and_wrangling.ipynb`](./notebooks/nb_silver_cleaning_and_wrangling.ipynb) (see [Silver Layer notes](./docs/silver-layer-wrangling.md)), exploratory analysis and hierarchy discovery in [`nb_exploratory_data_analysis_and_hierarchies.ipynb`](./notebooks/nb_exploratory_data_analysis_and_hierarchies.ipynb) (see [EDA notes](./docs/exploratory-data-analysis.md)), hierarchy-driven Star Schema modeling, and a governance layer for ticket triage and feedback write-back.
 - **Resilient Pipeline Orchestration (`pl_supply_chain_daily_orchestration`)**: Automated Fabric Data Pipeline coordinating sequential ingestion/wrangling, parallel AutoML batch scoring, conditional Gold layer branching, and semantic model refresh.
 - **Predictive ML & 90-Day Simulation**: Models for **Late Delivery Risk** and **Derived Operational Cost** (capturing cases where costs after discounts outweigh profit), paired with a 90-day simulated order batch scored through the models.
 - **Role-Based Fabric Org App (`Supply Chain Intelligence Portal`)**: Two audiences—**Business Users** (executive/operational reporting, Copilot Studio assistant, and business ticket/feedback forms) and **Data Scientists** (full technical views, notebooks, models, data layers, and a **Tickets Triage** sheet).
@@ -41,9 +41,9 @@ The end-to-end batch workflow is orchestrated via **`pl_supply_chain_daily_orche
 - `assets/` — Screenshots and diagrams supporting the documentation and walkthrough.
 - `dataflows/` — Dataflow Gen2 Power Query template (`.pqt`) and M script (`.pq`) for Bronze layer ingestion and schema standardization.
 - `pipelines/` — Fabric Data Pipeline definition/JSON export and orchestration notes for `pl_supply_chain_daily_orchestration`.
-- `notebooks/` — End-to-end Python notebooks including [`nb_silver_cleaning_and_wrangling.ipynb`](./notebooks/nb_silver_cleaning_and_wrangling.ipynb) (Silver Data Wrangler cleansing & operational cost), EDA/hierarchies, feature engineering, AutoML scoring, and Star Schema/90-day simulation.
+- `notebooks/` — End-to-end Python notebooks including [`nb_silver_cleaning_and_wrangling.ipynb`](./notebooks/nb_silver_cleaning_and_wrangling.ipynb) and [`nb_exploratory_data_analysis_and_hierarchies.ipynb`](./notebooks/nb_exploratory_data_analysis_and_hierarchies.ipynb), plus feature engineering, AutoML scoring, and Star Schema/90-day simulation.
 - `sql/` — SQL scripts/stored procedures for ticket triage and write-back governance.
-- `docs/` — Step-by-step notes on environment setup, data modeling, [Silver Layer cleansing & wrangling](./docs/silver-layer-wrangling.md), and the Org App / Copilot Studio integration.
+- `docs/` — Step-by-step notes on environment setup, data modeling, [Silver Layer cleansing & wrangling](./docs/silver-layer-wrangling.md), [exploratory data analysis](./docs/exploratory-data-analysis.md), and the Org App / Copilot Studio integration.
 
 ## Future Enhancements
 - Simulate incremental and streaming ingestion batches into the pipeline.
