@@ -55,6 +55,7 @@ flowchart TB
     FACT --> MEAS
     Preds --> MEAS
     PARM --> MEAS
+```
 
 ## Data Sources & Expressions (`expressions.tmdl`)
 - **`DirectLake - lh_supplychain_300_gold`**: Primary OneLake lakehouse connection (`35434b21-7317-4076-b77f-078a79294937` in workspace `29846b14-f761-4298-a179-490643a070c0`) providing `gold_fact_orders`, prediction tables, window slicers, and `_measures`.
