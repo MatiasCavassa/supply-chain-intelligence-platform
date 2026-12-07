@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=\"powerbi://api.powerbi.com/v1.0/myorg/Supply Chain Intelligence\";initial catalog=\"Supply Chain Intelligence Platform\";access mode=readonly;integrated security=ClaimsToken;semanticmodelid=08deeab7-201d-408a-bc9f-a0b9b6050db8"
+    }
+  }
+}

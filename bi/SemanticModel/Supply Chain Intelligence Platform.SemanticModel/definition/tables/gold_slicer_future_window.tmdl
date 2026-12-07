@@ -1,0 +1,43 @@
+table gold_slicer_future_window
+	lineageTag: f2c2e2f7-091f-4a7e-833f-78d79d42446f
+	sourceLineageTag: [dbo].[gold_slicer_future_window]
+
+	column Window_Label
+		dataType: string
+		lineageTag: a42b04b2-9b1b-4f91-86ef-81a38f79c3a4
+		sourceLineageTag: Window_Label
+		summarizeBy: none
+		sourceColumn: Window_Label
+		sortByColumn: Sort_Order
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Months_Forward
+		dataType: int64
+		formatString: 0
+		lineageTag: ce709761-6fc9-44df-8759-a13d3a4e897a
+		sourceLineageTag: Months_Forward
+		summarizeBy: sum
+		sourceColumn: Months_Forward
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sort_Order
+		dataType: int64
+		formatString: 0
+		lineageTag: 455ec1ff-d80a-4e77-b838-13622fd0fde4
+		sourceLineageTag: Sort_Order
+		summarizeBy: sum
+		sourceColumn: Sort_Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition gold_slicer_future_window = entity
+		mode: directLake
+		source
+			entityName: gold_slicer_future_window
+			schemaName: dbo
+			expressionSource: 'DirectLake - lh_supplychain_300_gold'
+

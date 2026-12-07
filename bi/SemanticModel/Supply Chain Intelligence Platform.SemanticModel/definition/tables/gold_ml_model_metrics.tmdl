@@ -1,0 +1,85 @@
+table gold_ml_model_metrics
+	lineageTag: 9c309e21-754f-4307-a458-9ac3c071cc1a
+	sourceLineageTag: [dbo].[gold_ml_model_metrics]
+
+	column Model_Name
+		dataType: string
+		lineageTag: 9c743987-0f37-4a52-bcde-e6a45cb2b3f3
+		sourceLineageTag: Model_Name
+		summarizeBy: none
+		sourceColumn: Model_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Target_Variable
+		dataType: string
+		lineageTag: e391a998-9a30-4dff-a015-297311702d78
+		sourceLineageTag: Target_Variable
+		summarizeBy: none
+		sourceColumn: Target_Variable
+
+		annotation SummarizationSetBy = Automatic
+
+	column ML_Task
+		dataType: string
+		lineageTag: d6f36ef7-bfa3-4496-9aec-2becaa49ff78
+		sourceLineageTag: ML_Task
+		summarizeBy: none
+		sourceColumn: ML_Task
+
+		annotation SummarizationSetBy = Automatic
+
+	column Winning_Algorithm
+		dataType: string
+		lineageTag: 4315277b-0038-4c5d-949c-defb4698b026
+		sourceLineageTag: Winning_Algorithm
+		summarizeBy: none
+		sourceColumn: Winning_Algorithm
+
+		annotation SummarizationSetBy = Automatic
+
+	column Model_Version
+		dataType: string
+		lineageTag: ea2110d9-e7cb-4463-b1e8-cd9c63f0e6f0
+		sourceLineageTag: Model_Version
+		summarizeBy: none
+		sourceColumn: Model_Version
+
+		annotation SummarizationSetBy = Automatic
+
+	column Metric_Name
+		dataType: string
+		lineageTag: e3560554-1544-4ab9-8f90-22a3db6cbb46
+		sourceLineageTag: Metric_Name
+		summarizeBy: none
+		sourceColumn: Metric_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Metric_Value
+		dataType: double
+		lineageTag: 03891c3a-d2fb-457e-ab08-705e15bc327c
+		sourceLineageTag: Metric_Value
+		summarizeBy: sum
+		sourceColumn: Metric_Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Training_Timestamp
+		dataType: string
+		lineageTag: 54d89919-f710-438e-a3e2-fd7c123b1e4b
+		sourceLineageTag: Training_Timestamp
+		summarizeBy: none
+		sourceColumn: Training_Timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	partition gold_ml_model_metrics = entity
+		mode: directLake
+		source
+			entityName: gold_ml_model_metrics
+			schemaName: dbo
+			expressionSource: 'DirectLake - lh_supplychain_300_gold'
+

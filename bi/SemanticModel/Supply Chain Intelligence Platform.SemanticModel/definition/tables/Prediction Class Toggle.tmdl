@@ -1,0 +1,48 @@
+table 'Prediction Class Toggle'
+	lineageTag: fb9398d6-ba7b-440b-a71c-61bf1e84d3db
+
+	column 'Prediction Class Toggle'
+		lineageTag: 7de40507-1014-4e1e-9361-67cfddd130fc
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Prediction Class Toggle Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Prediction Class Toggle Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prediction Class Toggle Fields'
+		isHidden
+		lineageTag: e6d168cd-b9bd-4525-8f53-cf990e444c6d
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Prediction Class Toggle Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prediction Class Toggle Order'
+		isHidden
+		formatString: 0
+		lineageTag: 4c281147-d658-4fbd-9faf-ce7e6c9b0b05
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Prediction Class Toggle' = calculated
+		mode: import
+		source =
+				{
+				    ("Late Orders (Risk = 1)", NAMEOF('gold_pred_late_delivery'[Actual_Late_Delivery_Risk]), 0),
+				    ("On-Time Orders (Risk = 0)", NAMEOF('gold_pred_late_delivery'[Predicted_Late_Delivery_Risk]), 1)
+				}
+
+	annotation PBI_Id = 5a5d4d387c264e07ba7468d5f0e66ddb
+

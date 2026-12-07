@@ -1,0 +1,122 @@
+table gold_dim_geography
+	lineageTag: 74707750-3fe4-46a5-a9e8-df2455454eba
+	sourceLineageTag: [dbo].[gold_dim_geography]
+
+	column Geography_Id
+		dataType: int64
+		formatString: 0
+		lineageTag: c697333f-c7c2-4289-b56a-cd80934c430d
+		sourceLineageTag: Geography_Id
+		summarizeBy: none
+		sourceColumn: Geography_Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Market
+		dataType: string
+		lineageTag: 684802de-e433-49c4-9217-4934bb9cd34f
+		sourceLineageTag: Market
+		summarizeBy: none
+		sourceColumn: Market
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order_Region
+		dataType: string
+		lineageTag: ea999773-cb3f-40c8-b6f7-6b1b21f6a517
+		sourceLineageTag: Order_Region
+		summarizeBy: none
+		sourceColumn: Order_Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order_Country
+		dataType: string
+		lineageTag: abe309f3-a2d0-46d8-a562-b47518aba396
+		sourceLineageTag: Order_Country
+		summarizeBy: none
+		sourceColumn: Order_Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order_State
+		dataType: string
+		lineageTag: 79117292-5d05-4cd6-a613-4aa1e4052f9a
+		sourceLineageTag: Order_State
+		summarizeBy: none
+		sourceColumn: Order_State
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order_City
+		dataType: string
+		lineageTag: 14998786-c1fc-4c04-af72-d9d5ae67356b
+		sourceLineageTag: Order_City
+		summarizeBy: none
+		sourceColumn: Order_City
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order_Zipcode
+		dataType: double
+		lineageTag: fd38d8ec-92af-4502-ba1e-05cb66b239b9
+		sourceLineageTag: Order_Zipcode
+		summarizeBy: none
+		sourceColumn: Order_Zipcode
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Latitude
+		dataType: double
+		lineageTag: ad378e88-ef34-4d96-9c10-dedcae2da1ee
+		sourceLineageTag: Latitude
+		summarizeBy: none
+		sourceColumn: Latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Longitude
+		dataType: double
+		lineageTag: c3f8b3e2-d66a-4e84-a60e-de381fbbcc91
+		sourceLineageTag: Longitude
+		summarizeBy: none
+		sourceColumn: Longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	hierarchy 'Market Hierarchy'
+		lineageTag: 9d9fc5a2-a973-4fb8-95eb-b4821d612e88
+
+		level Market
+			lineageTag: e831d907-6b37-4160-9eca-b456705e8f7f
+			column: Market
+
+		level Order_Region
+			lineageTag: fbf0e370-c4e3-4b88-8ad7-b0e08cb93f71
+			column: Order_Region
+
+		level Order_Country
+			lineageTag: 309bcdd9-0fee-4f29-adac-b0bb9aa3ef0f
+			column: Order_Country
+
+		level Order_State
+			lineageTag: 3f2d7c85-33bd-484f-9ace-94645f6202cf
+			column: Order_State
+
+		level Order_City
+			lineageTag: 1fe2d52d-3d28-47c8-9c09-67968f7a9be4
+			column: Order_City
+
+	partition gold_dim_geography = entity
+		mode: directLake
+		source
+			entityName: gold_dim_geography
+			schemaName: dbo
+			expressionSource: 'DirectLake - lh_supplychain_300_gold'
+

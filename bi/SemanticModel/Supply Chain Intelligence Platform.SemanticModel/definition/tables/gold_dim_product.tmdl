@@ -1,0 +1,94 @@
+table gold_dim_product
+	lineageTag: 527fe9d7-99b5-482a-983a-a0d688f61346
+	sourceLineageTag: [dbo].[gold_dim_product]
+
+	column Product_Card_Id
+		dataType: string
+		lineageTag: 1c305a0d-995d-40f6-b274-c8be42439ba3
+		sourceLineageTag: Product_Card_Id
+		summarizeBy: none
+		sourceColumn: Product_Card_Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product_Name
+		dataType: string
+		lineageTag: b20a82cf-9296-4efb-ba04-5343dffc3c96
+		sourceLineageTag: Product_Name
+		summarizeBy: none
+		sourceColumn: Product_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product_Price
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 256124f3-ff6f-4ff6-b2b5-7729e02af6bd
+		sourceLineageTag: Product_Price
+		summarizeBy: none
+		sourceColumn: Product_Price
+
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column Category_Id
+		dataType: string
+		lineageTag: 86453104-0cc2-44dd-93e5-1a99dc35fe8f
+		sourceLineageTag: Category_Id
+		summarizeBy: none
+		sourceColumn: Category_Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category_Name
+		dataType: string
+		lineageTag: 06052deb-1a1c-4167-b772-32c1ac138cd1
+		sourceLineageTag: Category_Name
+		summarizeBy: none
+		sourceColumn: Category_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Department_Id
+		dataType: string
+		lineageTag: a479df88-8d0e-4138-a89a-653a3836a225
+		sourceLineageTag: Department_Id
+		summarizeBy: none
+		sourceColumn: Department_Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Department_Name
+		dataType: string
+		lineageTag: bba4f823-7ae6-4812-bc2f-751f69dbc5e6
+		sourceLineageTag: Department_Name
+		summarizeBy: none
+		sourceColumn: Department_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Department_Name Hierarchy'
+		lineageTag: a3a03567-6a90-44d3-a551-9f2d53062c21
+
+		level Department_Name
+			lineageTag: 123c6b22-27a5-425d-b8d7-1e7320ec2a8d
+			column: Department_Name
+
+		level Category_Name
+			lineageTag: 00242d5e-2c8f-4b3f-b5e0-7d4820e53241
+			column: Category_Name
+
+		level Product_Name
+			lineageTag: 7541d928-ae1d-4459-bf2c-6a26f57e1885
+			column: Product_Name
+
+	partition gold_dim_product = entity
+		mode: directLake
+		source
+			entityName: gold_dim_product
+			schemaName: dbo
+			expressionSource: 'DirectLake - lh_supplychain_300_gold'
+

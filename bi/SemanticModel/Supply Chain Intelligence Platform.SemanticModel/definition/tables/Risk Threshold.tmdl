@@ -1,0 +1,27 @@
+table 'Risk Threshold'
+	lineageTag: 493c21c3-538c-461f-b946-750fe2dd42f8
+
+	measure 'Risk Threshold Value' = SELECTEDVALUE('Risk Threshold'[Risk Threshold], 0.5)
+		formatString: 0%;-0%;0%
+		lineageTag: f0a006c2-cd58-4cf3-b1f2-ba2fad7181fa
+
+	column 'Risk Threshold'
+		formatString: 0%;-0%;0%
+		displayFolder: 04. Dynamic Risk Threshold (What-if)
+		lineageTag: 91648b8e-af2a-4378-bae7-91eb12c7f887
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'Risk Threshold' = calculated
+		mode: import
+		source = GENERATESERIES(0, 1, 0.05)
+
+	annotation PBI_Id = 6b5cdb55835b4f60b43049d804a03e80
+

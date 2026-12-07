@@ -1,0 +1,220 @@
+table gold_dim_date
+	lineageTag: 670aae16-b934-4c48-a870-bfa13d164cdb
+	sourceLineageTag: [dbo].[gold_dim_date]
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: General Date
+		lineageTag: 0bad185e-6f19-4e90-868c-68c50b50fe84
+		sourceLineageTag: Date
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date_Key
+		dataType: int64
+		formatString: 0
+		lineageTag: 20610b3b-3abe-47d8-87d3-aa9c886a1556
+		sourceLineageTag: Date_Key
+		summarizeBy: none
+		sourceColumn: Date_Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 07976dc3-c808-45bf-b4b6-88d2a4f215d4
+		sourceLineageTag: Year
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: int64
+		formatString: 0
+		lineageTag: 5fccb9f0-9c48-4e16-85e1-647d69ddb5a0
+		sourceLineageTag: Quarter
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter_Name
+		dataType: string
+		lineageTag: 4a13153a-4486-4da8-bf5d-bd5249006a48
+		sourceLineageTag: Quarter_Name
+		summarizeBy: none
+		sourceColumn: Quarter_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year_Quarter
+		dataType: string
+		lineageTag: 04d79ebb-3fd8-462e-8bcc-fdf06eb017c5
+		sourceLineageTag: Year_Quarter
+		summarizeBy: none
+		sourceColumn: Year_Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_Number
+		dataType: int64
+		formatString: 0
+		lineageTag: 7ea9d064-346b-4bb4-af99-c871cfcc4272
+		sourceLineageTag: Month_Number
+		summarizeBy: none
+		sourceColumn: Month_Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_Name
+		dataType: string
+		lineageTag: 55bdcfc6-4022-4597-8c55-6d071677b01d
+		sourceLineageTag: Month_Name
+		summarizeBy: none
+		sourceColumn: Month_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_Short
+		dataType: string
+		lineageTag: ccfdb27e-04d3-435d-83d4-c12c0ec0651e
+		sourceLineageTag: Month_Short
+		summarizeBy: none
+		sourceColumn: Month_Short
+		sortByColumn: Month_Number
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year_Month
+		dataType: string
+		lineageTag: 948ab70e-9c69-4f17-aa82-622dabda8962
+		sourceLineageTag: Year_Month
+		summarizeBy: none
+		sourceColumn: Year_Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Week_Of_Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 14869e03-031e-468d-97b2-99604cac4a35
+		sourceLineageTag: Week_Of_Year
+		summarizeBy: none
+		sourceColumn: Week_Of_Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Day_Of_Month
+		dataType: int64
+		formatString: 0
+		lineageTag: a66cecf1-0abc-456c-8846-92f51168ac7d
+		sourceLineageTag: Day_Of_Month
+		summarizeBy: none
+		sourceColumn: Day_Of_Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Day_Of_Week_Num
+		dataType: int64
+		formatString: 0
+		lineageTag: c57cbe76-31e0-4e39-acb1-b3cab2002afc
+		sourceLineageTag: Day_Of_Week_Num
+		summarizeBy: none
+		sourceColumn: Day_Of_Week_Num
+
+		annotation SummarizationSetBy = Automatic
+
+	column Day_Name
+		dataType: string
+		lineageTag: 440ed338-d71b-4ab3-a62a-dec1977cedf1
+		sourceLineageTag: Day_Name
+		summarizeBy: none
+		sourceColumn: Day_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Day_Short
+		dataType: string
+		lineageTag: 3fa02886-faf0-46fc-a10e-ee17d98f005e
+		sourceLineageTag: Day_Short
+		summarizeBy: none
+		sourceColumn: Day_Short
+
+		annotation SummarizationSetBy = Automatic
+
+	column Is_Weekend
+		dataType: int64
+		formatString: 0
+		lineageTag: 78edf51d-511d-47f4-99df-54252ded329c
+		sourceLineageTag: Is_Weekend
+		summarizeBy: none
+		sourceColumn: Is_Weekend
+
+		annotation SummarizationSetBy = Automatic
+
+	column Is_Future_Forecast_Horizon
+		dataType: int64
+		formatString: 0
+		lineageTag: b8f28c27-00c2-4362-bee7-b4b445bad1af
+		sourceLineageTag: Is_Future_Forecast_Horizon
+		summarizeBy: none
+		sourceColumn: Is_Future_Forecast_Horizon
+
+		annotation SummarizationSetBy = Automatic
+
+	column End_Of_Month
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: ef5f8dbe-70f7-49eb-9372-28ad688dda7d
+		sourceLineageTag: End_Of_Month
+		summarizeBy: none
+		sourceColumn: End_Of_Month
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Year Hierarchy'
+		lineageTag: 8d3bada7-0122-40e2-ad3f-679905bb7e48
+
+		level Year
+			lineageTag: 4ec82e0c-32ed-445f-ac6c-eaa671b37da7
+			column: Year
+
+		level Quarter_Name
+			lineageTag: 77d82802-9129-4d0d-ae4e-17efae5896e7
+			column: Quarter_Name
+
+		level Month_Short
+			lineageTag: abc8c5e2-5aed-4031-a71a-2813d3c6abdf
+			column: Month_Short
+
+		level Week_Of_Year
+			lineageTag: c2840f07-cfa2-409f-869d-215fa385d2a0
+			column: Week_Of_Year
+
+		level Day_Of_Month
+			lineageTag: 836f1038-9124-44c7-880d-861a0a62c8d7
+			column: Day_Of_Month
+
+		level Day_Of_Week_Num
+			lineageTag: 276d87a0-1931-4805-8c59-f93876444842
+			column: Day_Of_Week_Num
+
+		level Day_Short
+			lineageTag: ff44b526-fb57-4ea6-8135-244bfc96d118
+			column: Day_Short
+
+	partition gold_dim_date = entity
+		mode: directLake
+		source
+			entityName: gold_dim_date
+			schemaName: dbo
+			expressionSource: 'DirectLake - lh_supplychain_300_gold'
+

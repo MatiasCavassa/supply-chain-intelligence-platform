@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "7e3fe4da59b078536fc7",
+  "position": {
+    "x": 15.757575757575758,
+    "y": 0,
+    "z": 1000,
+    "height": 685.57098074339456,
+    "width": 1240.4926108374384,
+    "tabOrder": 3000
+  },
+  "visualGroup": {
+    "displayName": "PredictiveInsights_DerivedOperationalCost",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

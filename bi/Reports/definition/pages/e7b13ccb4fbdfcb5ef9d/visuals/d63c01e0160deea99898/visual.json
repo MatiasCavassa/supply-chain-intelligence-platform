@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "d63c01e0160deea99898",
+  "position": {
+    "x": 20,
+    "y": 0,
+    "z": 3000,
+    "height": 683.34086168568922,
+    "width": 1230.2372372372374,
+    "tabOrder": 2000
+  },
+  "visualGroup": {
+    "displayName": "PredictiveInsights_LateDelivery",
+    "groupMode": "ScaleMode"
+  }
+}
