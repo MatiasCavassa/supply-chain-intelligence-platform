@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "MLModel",
+    "displayName": "model_late_delivery_risk"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2442c3b3-98a1-9ce1-4a18-2fa04c1d3055"
+  }
+}

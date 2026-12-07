@@ -1,0 +1,30 @@
+relationship c6647e88-d7dd-2085-3582-aac9e50992e9
+	fromColumn: gold_fact_orders.Shipping_Mode_Id
+	toColumn: gold_dim_shipping_mode.Shipping_Mode_Id
+
+relationship 96c1a8af-ead2-325d-37d0-1474a68927e9
+	fromColumn: gold_fact_orders.Product_Card_Id
+	toColumn: gold_dim_product.Product_Card_Id
+
+relationship 1598f6b4-3880-675b-01f6-945b1a0d84f4
+	fromColumn: gold_fact_orders.Geography_Id
+	toColumn: gold_dim_geography.Geography_Id
+
+relationship b7528b3d-3d08-9572-22d9-951add742148
+	fromColumn: gold_fact_orders.Order_Date
+	toColumn: gold_dim_date.Date
+
+relationship 9309588b-b1b2-92c5-9bd2-de5a85434bb0
+	fromColumn: gold_fact_orders.Customer_Id
+	toColumn: gold_dim_customer.Customer_Id
+
+relationship 1a97173a-c62a-802e-d156-46f8493aabf0
+	crossFilteringBehavior: bothDirections
+	fromColumn: gold_fact_orders.Order_Id
+	toColumn: gold_pred_late_delivery.Order_Id
+
+relationship 42fcc265-a73c-64cf-33ac-daa2807ea92b
+	crossFilteringBehavior: bothDirections
+	fromColumn: gold_fact_orders.Order_Item_Id
+	toColumn: gold_pred_operational_cost.Order_Item_Id
+

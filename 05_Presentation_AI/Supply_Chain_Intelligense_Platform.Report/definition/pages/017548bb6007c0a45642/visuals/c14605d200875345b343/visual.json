@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "c14605d200875345b343",
+  "position": {
+    "x": 5.5555555555555571,
+    "y": 64,
+    "z": 6000,
+    "height": 612.08875286916611,
+    "width": 1243.1493199169104,
+    "tabOrder": 4000
+  },
+  "visualGroup": {
+    "displayName": "Volume & Sales Risk",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

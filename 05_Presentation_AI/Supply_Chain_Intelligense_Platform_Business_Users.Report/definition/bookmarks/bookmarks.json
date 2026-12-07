@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmarksMetadata/1.0.0/schema.json",
+  "items": [
+    {
+      "name": "6b4847c98b5dde35e003"
+    },
+    {
+      "name": "e15277282e4c6b763d5c"
+    },
+    {
+      "name": "433759feab958b0a5849",
+      "displayName": "EDA",
+      "children": [
+        "83b8117344dc1b7370ba",
+        "1902fc4411b8b14ad40a",
+        "228ac010b015665a487b",
+        "8f36fe7d77b37c637394",
+        "d8a96479e04d88107609",
+        "86e58c0b033755d5d003"
+      ]
+    },
+    {
+      "name": "0a0e9a91b0e32d5207a9"
+    },
+    {
+      "name": "52c60bd8f3af44a303d8"
+    },
+    {
+      "name": "b55d63e61c97bfcb4719",
+      "displayName": "Machine Learning Models",
+      "children": [
+        "860f52e62d3a2c7e83c5",
+        "4bbf035fc3cbe38ff165"
+      ]
+    },
+    {
+      "name": "cc0d4f5ccc7d722a383e"
+    },
+    {
+      "name": "2779ec6371aa34660f94"
+    },
+    {
+      "name": "f6f10d73ad6bc1cc8d4e",
+      "displayName": "Predictive Insights",
+      "children": [
+        "b38884caf2c5d027d3aa",
+        "f291cf6950dc154501d1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+table gold_dim_customer
+	lineageTag: 67b70775-f520-4178-b006-70e0153e74e3
+	sourceLineageTag: [dbo].[gold_dim_customer]
+
+	column Customer_Id
+		dataType: string
+		lineageTag: af45acff-ecf9-42f9-b43e-d50513fb7e3a
+		sourceLineageTag: Customer_Id
+		summarizeBy: none
+		sourceColumn: Customer_Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_City
+		dataType: string
+		lineageTag: f929f493-d9c1-4056-b41a-2bb78d0179d1
+		sourceLineageTag: Customer_City
+		summarizeBy: none
+		sourceColumn: Customer_City
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Country
+		dataType: string
+		lineageTag: 0bdeebdb-b8be-4000-89bd-519ca558f4a2
+		sourceLineageTag: Customer_Country
+		summarizeBy: none
+		sourceColumn: Customer_Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Email
+		dataType: string
+		lineageTag: 2631fc3b-312b-4046-b991-3047deff437f
+		sourceLineageTag: Customer_Email
+		summarizeBy: none
+		sourceColumn: Customer_Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Fname
+		dataType: string
+		lineageTag: 6a817768-429c-4094-ba0f-bfb3c3de57c9
+		sourceLineageTag: Customer_Fname
+		summarizeBy: none
+		sourceColumn: Customer_Fname
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Lname
+		dataType: string
+		lineageTag: ba8809ae-00c0-49fe-8379-8de70b935d8e
+		sourceLineageTag: Customer_Lname
+		summarizeBy: none
+		sourceColumn: Customer_Lname
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Password
+		dataType: string
+		lineageTag: b5deb0e1-1584-4b4c-9c51-a5923c31b706
+		sourceLineageTag: Customer_Password
+		summarizeBy: none
+		sourceColumn: Customer_Password
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Segment
+		dataType: string
+		lineageTag: 7fcb2668-f495-4564-9bd7-8993813cfbc4
+		sourceLineageTag: Customer_Segment
+		summarizeBy: none
+		sourceColumn: Customer_Segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_State
+		dataType: string
+		lineageTag: 86d4eaf8-ca8b-4250-87b7-de3fa451f8bb
+		sourceLineageTag: Customer_State
+		summarizeBy: none
+		sourceColumn: Customer_State
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Street
+		dataType: string
+		lineageTag: 2b9f2fe7-7f0d-4207-9a5c-5a9683eb98a1
+		sourceLineageTag: Customer_Street
+		summarizeBy: none
+		sourceColumn: Customer_Street
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Zipcode
+		dataType: string
+		lineageTag: 256f1da8-f7fd-4132-8a50-a019eb2d4a04
+		sourceLineageTag: Customer_Zipcode
+		summarizeBy: none
+		sourceColumn: Customer_Zipcode
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latitude
+		dataType: double
+		lineageTag: 9306a1a7-bfc5-4afd-a5f7-a4f72a79c89b
+		sourceLineageTag: Latitude
+		summarizeBy: none
+		sourceColumn: Latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Longitude
+		dataType: double
+		lineageTag: 7354ceec-2132-4120-8470-efed89031e6b
+		sourceLineageTag: Longitude
+		summarizeBy: none
+		sourceColumn: Longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	hierarchy 'Customer_Country Hierarchy'
+		lineageTag: 9091e551-1132-4a17-851e-47351f04fc4b
+
+		level Customer_Country
+			lineageTag: c3f1c1ff-84ad-44b1-b444-fdd556148632
+			column: Customer_Country
+
+		level Customer_State
+			lineageTag: 5172674d-2c2c-40e4-aa14-1a8d00f1f499
+			column: Customer_State
+
+		level Customer_City
+			lineageTag: efc368b5-68ba-417a-a463-a26503b454e8
+			column: Customer_City
+
+		level Customer_Lname
+			lineageTag: a0f4cd2f-4767-4804-886a-008e3f27a28a
+			column: Customer_Lname
+
+	partition gold_dim_customer = entity
+		mode: directLake
+		source
+			entityName: gold_dim_customer
+			schemaName: dbo
+			expressionSource: 'DirectLake - lh_supplychain_300_gold'
+

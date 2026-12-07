@@ -1,0 +1,4663 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "EDA_Decompostion_Tree",
+  "name": "1902fc4411b8b14ad40a",
+  "options": {
+    "targetVisualNames": [
+      "6bcd536a4466926b3783"
+    ]
+  },
+  "explorationState": {
+    "version": "1.40",
+    "activeSection": "017548bb6007c0a45642",
+    "sections": {
+      "017548bb6007c0a45642": {
+        "visualContainers": {
+          "03b8aad301de04e60d90": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "21f42ce59b87d88d7132",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "fb9f8e0541aceb4ad26d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Dimension Explorer"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "05395b5270d08007cb32": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "ca111bef65b7703544d9",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_geography"
+                            }
+                          },
+                          "Property": "Latitude"
+                        }
+                      },
+                      "Function": 1
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9cca66a447ef30197b62",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_geography"
+                            }
+                          },
+                          "Property": "Longitude"
+                        }
+                      },
+                      "Function": 1
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "628c1b424db428ca7c01",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Actual Late Orders (Historical)"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "19d9ee7780e901d7d79b",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b3567dc567e670fc28e6",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Region"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "a841f65f298a2e5de1bd",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "c75af3a0f92e237ef1b0",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_City"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "iconMapSlicer99906171E08E452C9C884530F82BBB86",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_geography"
+                            }
+                          },
+                          "Property": "Longitude"
+                        }
+                      },
+                      "Function": 1
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "0c8e6f7eb865de84e057": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "6b8dc571b3090306e243",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "eb8d1a4088a53019baed",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "c573f0e5dfe5ed29a1ce",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Year"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "advancedSlicerVisual",
+              "objects": {}
+            }
+          },
+          "0d798569839592e28f64": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "10d34813d6c217e58867": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "139f4470e24533d4b0e6": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "e0782be1ed4b5a23b73f",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Year"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8eb8ce474de1ee662c1d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Month_Short"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3e481681cdc79b2c05cf",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Week_Of_Year"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8ad3b3a533ba6dc0f247",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Actual Late Orders (Historical)"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "ribbonChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Year"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Month_Short"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Week_Of_Year"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "13cfb12b4a48d524460b": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "2ed20906d8a0d8a004be",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "3fd7ee6c249494d8d0a7",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Region"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "39a50e507e35ab972a30",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "d5bb43c63e926d0c97d5",
+                  "type": "Advanced",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Hierarchy": "Year Hierarchy"
+                        }
+                      },
+                      "Level": "Year"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3964db5edd0cb9506443",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Hierarchy": "Year Hierarchy"
+                        }
+                      },
+                      "Level": "Quarter_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9359ca2a1e2aabd6e08c",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Hierarchy": "Year Hierarchy"
+                        }
+                      },
+                      "Level": "Month_Short"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "edc06163442f023dc81c",
+                  "type": "Advanced",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Hierarchy": "Year Hierarchy"
+                        }
+                      },
+                      "Level": "Day_Of_Week_Num"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "0ed5525360f3909af8b8",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Delivery Status"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "18b2e369dbe9bdb210b0",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Total Orders"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "6d1b4f1f753574f82ada",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Historical Late Rate %"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "lineStackedColumnComboChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Hierarchy": "Year Hierarchy"
+                        }
+                      },
+                      "Level": "Year"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "1889e371e25bc824429a": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "1cdbfc497a4b702e3e03": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "230d6085d060784e900b": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "6b8dc571b3090306e243",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "advancedSlicerVisual",
+              "objects": {}
+            }
+          },
+          "35cbc1d24d5b18b9c59d": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "369a45fc0995e6955738": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "ec5985daa8aabb10244d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ff3684801db0f0e983aa",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "2b810dc017d710257e8a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "eb20b8ca045a2a4bd400",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b125a4914e376b8b8206",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "963c535574aa00fc08df",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Month_Short"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "a343c8de8872a54aeb66",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Actual Late Orders (Historical)"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "4f713c00bdd2d4db83dc",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Property": "Year"
+                        }
+                      },
+                      "Function": 6
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "76ccb2a70ec76a5b118e",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Total Orders"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "44510ed880c73b287d29",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Historical Late Rate %"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "scatterChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  }
+                ],
+                "X": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Total Orders"
+                    }
+                  }
+                ]
+              },
+              "projections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  }
+                ],
+                "Play": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Month_Short"
+                    }
+                  }
+                ],
+                "Size": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Actual Late Orders (Historical)"
+                    }
+                  }
+                ],
+                "Tooltips": [
+                  {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Property": "Year"
+                        }
+                      },
+                      "Function": 6
+                    }
+                  }
+                ],
+                "X": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Total Orders"
+                    }
+                  }
+                ],
+                "Y": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Historical Late Rate %"
+                    }
+                  }
+                ]
+              },
+              "parameters": {
+                "Category": [
+                  {
+                    "expr": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "Dimension Explorer"
+                          }
+                        },
+                        "Property": "Dimension Explorer"
+                      }
+                    },
+                    "index": 1,
+                    "length": 4
+                  }
+                ]
+              }
+            }
+          },
+          "3ea463a628bee8878e08": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "6f862d1bdea112be4e7a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "6531d8d6a3db6f7fd353",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Dimension Explorer"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "6bcd536a4466926b3783": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "7a94be94eea5c017c583": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "7b826feda91ef1636f1e": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "831d365a971bb3a00449": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "233918d69fbfc71350ba",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "de093b2e432b66b1d7da",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Region"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "546881df4e06101ee44e",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "83907c2f6c0505112a5c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_City"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8dad566d890315aafdd2",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "308846c8c710bc804349",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "cfabb4c8ae82fcae9c97",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "86615b34088461e2afa6",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7215a798f040a555b874",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Department_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "511f20d777f76543b593",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Category_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3ab7f66b7e624904d3f4",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Product_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b267144e0f2fed6633ca",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "143c48ddc313714df3ae",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Shift"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7882f19de361f1ca1f67",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Hour"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "428f68e390f8e114894e",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Historical Late Rate %"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "pivotTable",
+              "objects": {},
+              "activeProjections": {
+                "Columns": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  }
+                ],
+                "Rows": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  }
+                ]
+              },
+              "projections": {
+                "Columns": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Region"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Department_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Category_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Product_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Shift"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Hour"
+                    }
+                  }
+                ],
+                "Rows": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Region"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Department_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Category_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Product_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Shift"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Hour"
+                    }
+                  }
+                ],
+                "Values": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Historical Late Rate %"
+                    }
+                  }
+                ]
+              },
+              "parameters": {
+                "Columns": [
+                  {
+                    "expr": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "Dimension Explorer Columns"
+                          }
+                        },
+                        "Property": "Dimension Explorer Columns"
+                      }
+                    },
+                    "index": 0,
+                    "length": 14
+                  }
+                ],
+                "Rows": [
+                  {
+                    "expr": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "Dimension Explorer"
+                          }
+                        },
+                        "Property": "Dimension Explorer"
+                      }
+                    },
+                    "index": 0,
+                    "length": 14,
+                    "sortDirection": 1
+                  }
+                ]
+              }
+            }
+          },
+          "8703ffe6736760d4d0ee": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "6b8dc571b3090306e243",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "cb544e2937eeaa0b41d6",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_geography"
+                            }
+                          },
+                          "Hierarchy": "Market Hierarchy"
+                        }
+                      },
+                      "Level": "Market"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "a7b0ce2eac52e4865941",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_geography"
+                            }
+                          },
+                          "Hierarchy": "Market Hierarchy"
+                        }
+                      },
+                      "Level": "Order_Region"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "34ab23fd07e5bede8989",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_geography"
+                            }
+                          },
+                          "Hierarchy": "Market Hierarchy"
+                        }
+                      },
+                      "Level": "Order_Country"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "c800309c9a3e4da9f34b",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_geography"
+                            }
+                          },
+                          "Hierarchy": "Market Hierarchy"
+                        }
+                      },
+                      "Level": "Order_State"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "fcc248b23a85c1f890da",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_geography"
+                            }
+                          },
+                          "Hierarchy": "Market Hierarchy"
+                        }
+                      },
+                      "Level": "Order_City"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_geography"
+                            }
+                          },
+                          "Hierarchy": "Market Hierarchy"
+                        }
+                      },
+                      "Level": "Market"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "87f2369d92c3dcd0b6ac": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "50244a000969ed1a93c6",
+                  "type": "Advanced",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "g",
+                        "Entity": "gold_dim_date",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "Comparison": {
+                                "ComparisonKind": 0,
+                                "Left": {
+                                  "Column": {
+                                    "Expression": {
+                                      "SourceRef": {
+                                        "Source": "g"
+                                      }
+                                    },
+                                    "Property": "Year"
+                                  }
+                                },
+                                "Right": {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Year"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "advancedSlicerVisual",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Year"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "8926a473beca21a80944": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "eb8d1a4088a53019baed",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "advancedSlicerVisual",
+              "objects": {}
+            }
+          },
+          "929b1f7cba2939518c2a": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "6677ae5469bfb2bc1c0b",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Date"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "general": [
+                    {
+                      "properties": {
+                        "filter": {
+                          "filter": {
+                            "Version": 2,
+                            "From": [
+                              {
+                                "Name": "g",
+                                "Entity": "gold_dim_date",
+                                "Type": 0
+                              }
+                            ],
+                            "Where": [
+                              {
+                                "Condition": {
+                                  "Comparison": {
+                                    "ComparisonKind": 2,
+                                    "Left": {
+                                      "Column": {
+                                        "Expression": {
+                                          "SourceRef": {
+                                            "Source": "g"
+                                          }
+                                        },
+                                        "Property": "Date"
+                                      }
+                                    },
+                                    "Right": {
+                                      "Literal": {
+                                        "Value": "datetime'2015-01-01T00:00:00'"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "data": [
+                    {
+                      "properties": {
+                        "startDate": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "datetime'2015-01-01T00:00:00'"
+                            }
+                          }
+                        },
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Between'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Date"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Date"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "95652c02d119b60eb70c": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "c526250c2f8896d6d089",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "cae6e9c454e8762e311a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "57a5a943dac167b58a84",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Region"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "0da63743242523b54e8c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8bfffb5b64ba41002fcd",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_City"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "a4dabb65c0126ea61ed5",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "4c78c4508cc49f793741",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "bf9fd6c6163927a656e5",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "a4153d9a137ae8140e6c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Department_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "27d3008a2a71eef215bc",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Category_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "26e57667a564628450e3",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Product_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ca39c23c82a23157fb2d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "24ac8128432f00741644",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Shift"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ec88722407dc2412c69b",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Hour"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "96fff881c0f28f0a4c6c",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Total Financial Loss"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "4530a870b9ca80569e1e",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "barChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Total Financial Loss"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  }
+                ]
+              },
+              "projections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Region"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Department_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Category_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Product_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Shift"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Hour"
+                    }
+                  }
+                ],
+                "Y": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Total Financial Loss"
+                    }
+                  }
+                ]
+              },
+              "parameters": {
+                "Category": [
+                  {
+                    "expr": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "Dimension Explorer"
+                          }
+                        },
+                        "Property": "Dimension Explorer"
+                      }
+                    },
+                    "index": 1,
+                    "length": 14
+                  }
+                ]
+              }
+            }
+          },
+          "99b07a5e7b9280045e4d": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "f9389bd070fc2a9f9f69",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "d99b1e7ac9fda370a492",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7c575758f62e42e8849c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "1272d023fdf3d9b2fb6c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "6ffd0a0febf62c412511",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "07a026379051b55079e5",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Total Sales (Historical)"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "barChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  }
+                ]
+              },
+              "projections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  }
+                ],
+                "Y": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Total Sales (Historical)"
+                    }
+                  }
+                ]
+              },
+              "parameters": {
+                "Category": [
+                  {
+                    "expr": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "Dimension Explorer"
+                          }
+                        },
+                        "Property": "Dimension Explorer"
+                      }
+                    },
+                    "index": 1,
+                    "length": 4
+                  }
+                ]
+              }
+            }
+          },
+          "9da0f99c389e616fd9b1": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "a37352d0a542aed21be5": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "5b45bb4e7b3c5fd6895a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Id"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "44f1bf77979bcfdf7595",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "25cab4c69211ab9412a3",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Lname"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ff84eb6ad27aca867b7d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "91914b0a9e3d06cddc70",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_City"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "d5e9f4c3b4e989e1988c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "efffbfdab12579204f03",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Days_for_shipment_scheduled"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9a556c843a98af7a1a1b",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Date"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f21bba4dc24e6e44e7af",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Shipping_Date"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ea6cd8b59e6a04205a74",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_fact_orders"
+                            }
+                          },
+                          "Property": "Days_for_shipping_real"
+                        }
+                      },
+                      "Function": 1
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "316fb6f15705b9492bca",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Delivery_Status"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "96efe61e5dabfaabb578",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Avg Shipping Delay (Days)"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "tableEx",
+              "objects": {}
+            }
+          },
+          "a9411cad09a2a3da7e65": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "080db2e290628d18a07b",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Avg Shipping Delay (Days)"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "53f81e45718e1f299c47",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Id"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "3d1563752e380e9b1f85",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "BoxandWhiskerByMAQ1823AD39DT234AB532063E128AX",
+              "objects": {},
+              "activeProjections": {
+                "categoryGroup": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "a97900e5284024374033": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "bf3504e94741dfb806a5",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer Columns"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7c47b41abb1983835df2",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer Columns"
+                        }
+                      },
+                      "Property": "Dimension Explorer Columns"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer Columns"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "a9da11d7e1a02661d8da": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "aa53f3d7730049cb0aa0": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "e8aec5c38bb0fbeb8d62",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer Columns"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "29c8eccf422ce6faf35c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer Columns"
+                        }
+                      },
+                      "Property": "Dimension Explorer Columns"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer Columns"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "ab8f96a82a6770600b59": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "0f4762b827119f6b8573",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "b40b6094efe216ce78a5",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "2ef1044a7a16e4d5399d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "2f77eb4677144fdcfb4f",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Department_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "5b98c09dd7284af48880",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Shift"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "72640f480a812d2a2a4a",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Late_delivery_risk"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "keyDriversVisual",
+              "objects": {}
+            }
+          },
+          "b15508c0c8d1670b67e8": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "bc226b45dc0806659103": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "bdf2f73c097439c3ce31": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "6b8dc571b3090306e243",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "239f34a57727e188604e",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_product"
+                            }
+                          },
+                          "Hierarchy": "Department_Name Hierarchy"
+                        }
+                      },
+                      "Level": "Product_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "bba1a759e97668c0b20c",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_product"
+                            }
+                          },
+                          "Hierarchy": "Department_Name Hierarchy"
+                        }
+                      },
+                      "Level": "Department_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "a7abfc11d7d01c697727",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_product"
+                            }
+                          },
+                          "Hierarchy": "Department_Name Hierarchy"
+                        }
+                      },
+                      "Level": "Category_Name"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_product"
+                            }
+                          },
+                          "Hierarchy": "Department_Name Hierarchy"
+                        }
+                      },
+                      "Level": "Department_Name"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "c003460a1ec3b190d0c0": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "67424054d05e9af81a23",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f1fdcc4d51a77ce0f45a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Dimension Explorer"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "c560663cd35d1054cc73": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "2ed20906d8a0d8a004be",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "3fd7ee6c249494d8d0a7",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Region"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "39a50e507e35ab972a30",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  "howCreated": 1
+                },
+                {
+                  "name": "b38498bcb2963c5b9485",
+                  "type": "Advanced",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Hierarchy": "Year Hierarchy"
+                        }
+                      },
+                      "Level": "Year"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "527631e846f1562ce777",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Hierarchy": "Year Hierarchy"
+                        }
+                      },
+                      "Level": "Quarter_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "466c163ceffd347e6d0b",
+                  "type": "Categorical",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Hierarchy": "Year Hierarchy"
+                        }
+                      },
+                      "Level": "Month_Short"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "41300fd94bb6eb34a9a4",
+                  "type": "Advanced",
+                  "expression": {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Hierarchy": "Year Hierarchy"
+                        }
+                      },
+                      "Level": "Day_Of_Week_Num"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "930e6f4cdd759deb002b",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Actual Operational Cost"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "c1b11d9a1f73a45811c5",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Historical Sales"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "areaChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "HierarchyLevel": {
+                      "Expression": {
+                        "Hierarchy": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "gold_dim_date"
+                            }
+                          },
+                          "Hierarchy": "Year Hierarchy"
+                        }
+                      },
+                      "Level": "Year"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "d486fffd9302b48ee867": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "158a221d930a57f1c3c9",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ab2ac206ad222ec9b932",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Region"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9dc6c798a31df979b40d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "bac4286ab5353207d5bd",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_City"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ef6c4a44e6850383dddf",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "e11aedafb541537cce3a",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "ddb92352b10514d8a29d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "808878dc15f262659d7c",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "37ed85c19d6d0e0e3365",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Department_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "38e38fcaa3f6b9e0b747",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Category_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "971976e37d88a928c46f",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Product_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7b09cd444cd4c86672d8",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "1fbac8ccea99e1d06b35",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Shift"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "754e9149ac717b94bb28",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Hour"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "5b3c2465e38fbed31cdc",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Profit Margin %"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "pivotTable",
+              "objects": {},
+              "activeProjections": {
+                "Columns": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  }
+                ],
+                "Rows": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  }
+                ]
+              },
+              "projections": {
+                "Columns": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Region"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Department_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Category_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Product_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Shift"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Hour"
+                    }
+                  }
+                ],
+                "Rows": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Market"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Region"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Segment"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Country"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_Fname"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Department_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Category_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Product_Name"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Shift"
+                    }
+                  },
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_fact_orders"
+                        }
+                      },
+                      "Property": "Order_Hour"
+                    }
+                  }
+                ],
+                "Values": [
+                  {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Profit Margin %"
+                    }
+                  }
+                ]
+              },
+              "parameters": {
+                "Columns": [
+                  {
+                    "expr": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "Dimension Explorer Columns"
+                          }
+                        },
+                        "Property": "Dimension Explorer Columns"
+                      }
+                    },
+                    "index": 0,
+                    "length": 14
+                  }
+                ],
+                "Rows": [
+                  {
+                    "expr": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "Dimension Explorer"
+                          }
+                        },
+                        "Property": "Dimension Explorer"
+                      }
+                    },
+                    "index": 0,
+                    "length": 14
+                  }
+                ]
+              }
+            }
+          },
+          "d71e6d5aae0944d8a2eb": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "d98d9d4003bd401772c0": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "31b9787c978cfde6bf95",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f3db618ef17f1406ad36",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Dimension Explorer"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "listSlicer",
+              "objects": {},
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dimension Explorer"
+                        }
+                      },
+                      "Property": "Value4"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "db0337c7143a54d0c860": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "7829d205e1696fddc1ef",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Year"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "advancedSlicerVisual",
+              "objects": {}
+            }
+          },
+          "ef2d5009903e5dd0651b": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "490f61e133015dac30c1",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Date"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Between'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Date"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "f050fe482a7329d3e99c": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "cbef7a084974e52e3f18",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Delay Days Axis"
+                        }
+                      },
+                      "Property": "Value"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "2d12ed4f8a0b2e63c09d",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Orders by Delay Days"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "columnChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Delay Days Axis"
+                        }
+                      },
+                      "Property": "Value"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "f4cc196b77827420da3a": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "f632bf01bc7052635a08": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "2567e5060ec7025d30a3",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_customer"
+                        }
+                      },
+                      "Property": "Customer_City"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "6fc3560eb5d8ad407649",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Property": "Order_City"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "5a52efcc55b9cc29a3ed",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_product"
+                        }
+                      },
+                      "Property": "Product_Name"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "f3da8d5de90500d9b432",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "8ab5107017a00d0d91b1",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_measures"
+                        }
+                      },
+                      "Property": "Total Financial Loss"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "decompositionTreeVisual",
+              "objects": {},
+              "activeProjections": {
+                "ExplainBy": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_shipping_mode"
+                        }
+                      },
+                      "Property": "Shipping_Mode"
+                    }
+                  }
+                ]
+              },
+              "expansionStates": [
+                {
+                  "roles": [
+                    "ExplainBy"
+                  ],
+                  "levels": [
+                    {
+                      "queryRefs": [
+                        "gold_dim_shipping_mode.Shipping_Mode"
+                      ],
+                      "isCollapsed": true,
+                      "identityKeys": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Entity": "gold_dim_shipping_mode"
+                              }
+                            },
+                            "Property": "Shipping_Mode"
+                          }
+                        }
+                      ],
+                      "isPinned": true,
+                      "AIInformation": {
+                        "method": "MinSplit"
+                      }
+                    },
+                    {
+                      "queryRefs": [
+                        "gold_dim_geography.Order_City"
+                      ],
+                      "isCollapsed": true,
+                      "identityKeys": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Entity": "gold_dim_geography"
+                              }
+                            },
+                            "Property": "Order_City"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "queryRefs": [
+                        "gold_dim_customer.Customer_City"
+                      ],
+                      "isCollapsed": true,
+                      "identityKeys": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Entity": "gold_dim_customer"
+                              }
+                            },
+                            "Property": "Customer_City"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "queryRefs": [
+                        "gold_dim_product.Product_Name"
+                      ],
+                      "isCollapsed": true,
+                      "identityKeys": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Entity": "gold_dim_product"
+                              }
+                            },
+                            "Property": "Product_Name"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "root": {
+                    "identityValues": null
+                  }
+                }
+              ]
+            }
+          },
+          "fd59dfe451cd50b6aaa6": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "72e3346be97f170667ee",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Date"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Between'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_date"
+                        }
+                      },
+                      "Property": "Date"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "ff9470bb7f51edb46d9f": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          }
+        },
+        "visualContainerGroups": {
+          "5861b3b0408a877005b7": {
+            "isHidden": false
+          },
+          "a5c97aa0da3ca10946c1": {
+            "isHidden": true
+          },
+          "c0dd51c5a3138a310b9a": {
+            "isHidden": true
+          },
+          "c14605d200875345b343": {
+            "isHidden": true
+          },
+          "daf3a910ba8cb84cc38a": {
+            "isHidden": true
+          },
+          "e30724a2b0100a1875c8": {
+            "isHidden": true
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

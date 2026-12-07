@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "5861b3b0408a877005b7",
+  "position": {
+    "x": 3.3333333333333428,
+    "y": 74.013605442176868,
+    "z": 8000,
+    "height": 598.639455782313,
+    "width": 1253.8095238095241,
+    "tabOrder": 3000
+  },
+  "visualGroup": {
+    "displayName": "Decompostion Tree",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

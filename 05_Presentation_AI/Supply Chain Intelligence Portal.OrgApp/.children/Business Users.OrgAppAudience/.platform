@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "OrgAppAudience",
+    "displayName": "Business Users"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a358f083-ecdc-ba20-498f-ad5fd94cd316"
+  }
+}

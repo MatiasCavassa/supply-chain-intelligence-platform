@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "42d2d4320a30c5986a62",
+  "position": {
+    "x": 445,
+    "y": 0,
+    "z": 24000,
+    "height": 414,
+    "width": 266,
+    "tabOrder": 9000
+  },
+  "visualGroup": {
+    "displayName": "SubGroup EDA",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

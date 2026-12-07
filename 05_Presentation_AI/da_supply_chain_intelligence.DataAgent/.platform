@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataAgent",
+    "displayName": "da_supply_chain_intelligence"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "43b065e0-3422-941b-4398-489588133b0c"
+  }
+}

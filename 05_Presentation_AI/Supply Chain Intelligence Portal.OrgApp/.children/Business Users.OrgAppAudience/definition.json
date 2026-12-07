@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/orgappaudience/definition/orgAppAudienceDefinition/1.0.0/schema.json",
+  "settings": {
+    "hasAccessToHiddenContent": false,
+    "tabOrder": 1
+  },
+  "parentAppId": "0085972d-b1a8-a1ae-4790-2c9ed4c570fa",
+  "elementReferences": [
+    {
+      "elementId": "5a698156-e589-49f7-bf21-5642e5692207",
+      "itemType": "Report",
+      "itemLogicalId": "33ef3e87-b1f5-9d29-4809-b62f148d985d"
+    },
+    {
+      "elementId": "d6826917-72a7-4778-a3c2-1566fdce7004"
+    },
+    {
+      "elementId": "8a7b48fc-05b5-476a-84fc-032f19ef52a8"
+    },
+    {
+      "elementId": "58ca2475-74ad-44ba-b322-0c3196afec4c",
+      "itemType": "Report",
+      "itemLogicalId": "ff57fa70-80d8-90f0-490d-2e4949ac2116"
+    },
+    {
+      "elementId": "e2008030-0240-4d10-8b41-f0c760d2d714"
+    }
+  ]
+}

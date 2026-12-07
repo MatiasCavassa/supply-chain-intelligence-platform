@@ -1,0 +1,82 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "3f5e44f0bb292a69e25a",
+  "displayName": "Model Performance",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Slide6.PNG'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "Slide66426350678178895.PNG"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Normal'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "07d9d348b995868caf13",
+      "target": "855a37d7abf50b351209",
+      "type": "NoFilter"
+    },
+    {
+      "source": "07d9d348b995868caf13",
+      "target": "b9b999175100a1717126",
+      "type": "NoFilter"
+    },
+    {
+      "source": "5a32ae399a0b9d87f9e7",
+      "target": "0bf6bf8776d481cd3549",
+      "type": "HighlightFilter"
+    },
+    {
+      "source": "0bf6bf8776d481cd3549",
+      "target": "5a32ae399a0b9d87f9e7",
+      "type": "DataFilter"
+    },
+    {
+      "source": "6e12296b5d35a297a1d6",
+      "target": "0c3150126b105b6dea6c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ea8ebbdda61127a7e7d0",
+      "target": "619fd79e54bc63914fcf",
+      "type": "DataFilter"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "be1efc5ddf406a8cb213",
+  "position": {
+    "x": 19,
+    "y": 0,
+    "z": 2000,
+    "height": 691,
+    "width": 1242,
+    "tabOrder": 0
+  },
+  "visualGroup": {
+    "displayName": "Classification Late Delivery Risk",
+    "groupMode": "ScaleMode"
+  }
+}

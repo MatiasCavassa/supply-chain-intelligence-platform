@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "MLExperiment",
+    "displayName": "exp_derived_operational_cost",
+    "description": ""
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5b94e760-2f3f-aa57-44b9-484b92b7721f"
+  }
+}

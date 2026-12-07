@@ -1,0 +1,40 @@
+table gold_dim_shipping_mode
+	lineageTag: 1445ea29-6963-4cca-9bd7-05e5e832a474
+	sourceLineageTag: [dbo].[gold_dim_shipping_mode]
+
+	column Shipping_Mode_Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ddbe09d-add9-44a1-b2e8-3f97f0d86c1c
+		sourceLineageTag: Shipping_Mode_Id
+		summarizeBy: none
+		sourceColumn: Shipping_Mode_Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Shipping_Mode
+		dataType: string
+		lineageTag: 14af36a8-7606-4c6f-be28-888eb21a15da
+		sourceLineageTag: Shipping_Mode
+		summarizeBy: none
+		sourceColumn: Shipping_Mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column Days_for_shipment_scheduled
+		dataType: int64
+		formatString: 0
+		lineageTag: b2221648-f1a4-411c-beed-e94f9751aebb
+		sourceLineageTag: Days_for_shipment_scheduled
+		summarizeBy: none
+		sourceColumn: Days_for_shipment_scheduled
+
+		annotation SummarizationSetBy = Automatic
+
+	partition gold_dim_shipping_mode = entity
+		mode: directLake
+		source
+			entityName: gold_dim_shipping_mode
+			schemaName: dbo
+			expressionSource: 'DirectLake - lh_supplychain_300_gold'
+

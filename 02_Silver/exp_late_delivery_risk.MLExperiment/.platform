@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "MLExperiment",
+    "displayName": "exp_late_delivery_risk",
+    "description": ""
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6a6c4868-28a4-a7f1-4f79-8bae0adb38cf"
+  }
+}

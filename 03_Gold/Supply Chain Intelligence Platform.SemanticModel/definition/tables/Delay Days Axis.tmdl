@@ -1,0 +1,26 @@
+table 'Delay Days Axis'
+	lineageTag: b53f4237-09de-462a-b2cf-4057a158344e
+
+	measure 'Delay Days Axis Value' = SELECTEDVALUE('Delay Days Axis'[Value], 0)
+		formatString: 0
+		lineageTag: f385e32e-b5c8-4df3-92a6-bd93405ba758
+
+	column Value
+		formatString: 0
+		lineageTag: de703c8c-7e58-4443-aef0-1b6c96fb560e
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'Delay Days Axis' = calculated
+		mode: import
+		source = GENERATESERIES(-5, 10, 1)
+
+	annotation PBI_Id = ccc3c6ff6b474a2bbe557a4588f8af89
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "OrgAppAudience",
+    "displayName": "Data Scientist"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "871ce9cd-74f0-af02-48af-28f7340c96c8"
+  }
+}

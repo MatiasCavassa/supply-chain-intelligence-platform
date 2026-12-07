@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Ticket_Form_Business_Users"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ff57fa70-80d8-90f0-490d-2e4949ac2116"
+  }
+}

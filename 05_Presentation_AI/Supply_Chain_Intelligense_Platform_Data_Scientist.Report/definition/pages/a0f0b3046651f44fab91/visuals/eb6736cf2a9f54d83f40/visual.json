@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "eb6736cf2a9f54d83f40",
+  "position": {
+    "x": 22.809224318658281,
+    "y": 299.20335429769392,
+    "z": 3000,
+    "height": 382.38993710691824,
+    "width": 1231.6981132075471,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "PowerApps_PBI_CV_C29F1DCC_81F5_4973_94AD_0517D44CC06A",
+    "query": {
+      "queryState": {
+        "table": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Forecast_Feedback_Tickets"
+                    }
+                  },
+                  "Property": "Ticket_Number"
+                }
+              },
+              "queryRef": "Forecast_Feedback_Tickets.Ticket_Number",
+              "nativeQueryRef": "Ticket_Number"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "appId": {
+              "expr": {
+                "Literal": {
+                  "Value": "'/providers/Microsoft.PowerApps/apps/5c2e2af0-326d-41fe-a5fe-5ad366423b75'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

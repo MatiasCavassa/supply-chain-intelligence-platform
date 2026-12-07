@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "c0dd51c5a3138a310b9a",
+  "position": {
+    "x": 5.5555555555555429,
+    "y": 60.98303610265333,
+    "z": 10000,
+    "height": 631.90952588081768,
+    "width": 1249.4857667584938,
+    "tabOrder": 1000
+  },
+  "visualGroup": {
+    "displayName": "Key Influencers",
+    "groupMode": "ScaleMode"
+  }
+}

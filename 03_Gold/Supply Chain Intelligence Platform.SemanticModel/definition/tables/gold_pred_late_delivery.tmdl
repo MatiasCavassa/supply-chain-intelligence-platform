@@ -1,0 +1,92 @@
+table gold_pred_late_delivery
+	lineageTag: ec525b38-eb31-45cc-bf24-2a087850d91d
+	sourceLineageTag: [dbo].[gold_pred_late_delivery]
+
+	column Order_Id
+		dataType: string
+		lineageTag: e104bb9c-7075-47fc-9dd1-1b4575c0f402
+		sourceLineageTag: Order_Id
+		summarizeBy: none
+		sourceColumn: Order_Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Actual_Late_Delivery_Risk
+		dataType: int64
+		formatString: 0
+		lineageTag: 3c008518-d026-4186-9d4f-5ce13298cc9b
+		sourceLineageTag: Actual_Late_Delivery_Risk
+		summarizeBy: none
+		sourceColumn: Actual_Late_Delivery_Risk
+
+		annotation SummarizationSetBy = Automatic
+
+	column Predicted_Late_Delivery_Risk
+		dataType: int64
+		formatString: 0
+		lineageTag: d9601bf7-e9c1-48d3-9199-d70c5cef4153
+		sourceLineageTag: Predicted_Late_Delivery_Risk
+		summarizeBy: none
+		sourceColumn: Predicted_Late_Delivery_Risk
+
+		annotation SummarizationSetBy = Automatic
+
+	column Late_Risk_Probability
+		dataType: double
+		lineageTag: 8a5ed57c-4737-4d20-9efe-a0714798f80d
+		sourceLineageTag: Late_Risk_Probability
+		summarizeBy: none
+		sourceColumn: Late_Risk_Probability
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Data_Split
+		dataType: string
+		lineageTag: 43a39e1c-5734-4aea-bed9-fff1f88f6549
+		sourceLineageTag: Data_Split
+		summarizeBy: none
+		sourceColumn: Data_Split
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Actual Label' = ```
+			
+			IF(
+			    gold_pred_late_delivery[Actual_Late_Delivery_Risk] = 1, 
+			    "Actual Late (1)", 
+			    "Actual On-Time (0)"
+			)
+			```
+		lineageTag: 4ee8b80a-6404-4f17-8e66-c2db0e79eda6
+		summarizeBy: none
+		expressionContext: userContext
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Predicted Label' = ```
+			
+			IF(
+			    gold_pred_late_delivery[Predicted_Late_Delivery_Risk] = 1, 
+			    "Predicted Late (1)", 
+			    "Predicted On-Time (0)"
+			)
+			```
+		lineageTag: 8498e2f6-31d0-44c8-9228-405995302a29
+		summarizeBy: none
+		expressionContext: userContext
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition gold_pred_late_delivery = entity
+		mode: directLake
+		source
+			entityName: gold_pred_late_delivery
+			schemaName: dbo
+			expressionSource: 'DirectLake - lh_supplychain_300_gold'
+

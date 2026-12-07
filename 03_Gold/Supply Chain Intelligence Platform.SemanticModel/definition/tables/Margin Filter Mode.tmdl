@@ -1,0 +1,37 @@
+table 'Margin Filter Mode'
+	lineageTag: df275e0f-61be-4f49-91e6-25bd21e74d2f
+
+	column Mode
+		lineageTag: f489bef0-eba2-458a-aa12-9678bf7d4f35
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mode]
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order
+		formatString: 0
+		lineageTag: aef6f915-b096-49e9-9b87-a58ce6240f9e
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Order]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Margin Filter Mode' = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "Mode", STRING,
+				    "Order", INTEGER,
+				    {
+				        { "All Margins", 0 },
+				        { "Below Threshold (Risk)", 1 },
+				        { "Above Threshold (Healthy)", 2 }
+				    }
+				)
+
+	annotation PBI_Id = b5377f3f953f4a9287ae37efea42229a
+

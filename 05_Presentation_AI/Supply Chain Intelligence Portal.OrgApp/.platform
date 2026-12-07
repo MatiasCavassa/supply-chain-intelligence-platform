@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "OrgApp",
+    "displayName": "Supply Chain Intelligence Portal"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0085972d-b1a8-a1ae-4790-2c9ed4c570fa"
+  }
+}

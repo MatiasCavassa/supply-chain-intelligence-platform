@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "ebcc582788dda6366223",
+  "position": {
+    "x": 980,
+    "y": 0,
+    "z": 20000,
+    "height": 223,
+    "width": 300,
+    "tabOrder": 5000
+  },
+  "visualGroup": {
+    "displayName": "SubGroup PI",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

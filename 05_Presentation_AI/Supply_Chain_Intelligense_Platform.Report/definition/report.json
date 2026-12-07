@@ -1,0 +1,216 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY26SU07",
+      "reportVersionAtImport": {
+        "visual": "2.11.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Storm",
+      "reportVersionAtImport": {
+        "visual": "2.11.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "iconMapSlicer99906171E08E452C9C884530F82BBB86",
+    "maps_lite",
+    "cartogram",
+    "PBI_CV_EB3A4088_75C5_4746_9D8B_255A7B7ECD6D",
+    "MapBySquillion",
+    "chartexposankeydiagramD70B8BC1836C4420A7BFCE36F48EE4BE",
+    "sankey02300D1BE6F5427989F3DE31CCA9E0F32020",
+    "histogram7D0E580F1FEB4DDA901A6D8146EA6387",
+    "flowmap30CFDD5B92F848C88242B1E81C8C33C7",
+    "iconMapProE938B1CED4834168A55864E1F8E7242E",
+    "flowmapMapLibreB7F3A9D2E4C6",
+    "flowPath8C10DFEDFDA843738C13408A994374F4",
+    "SunburstVizA96234ADB8D143D1837FEC426BB34781",
+    "Sunburst1445472000808",
+    "plumeSunburstE157D96C0C32496286BD12E747C8F76F",
+    "doubleDonut2B2DE03D219E04DFF80684A45ECA4D25E",
+    "ZebraBITablesBAE31B370F254F808553548EFB35BFA5",
+    "advanceCardE03760C5AB684758B56AA29F9E6C257B",
+    "cardWithStatesByOKVIZ1379955260C24C1F81BC865FBF061388",
+    "htmlContent443BE3AD55E043BF878BED274D3A6865",
+    "BoxandWhiskerByMAQ1823AD39DT234AB532063E128AX",
+    "boxandwhiskerwithpoints3B3DF5C11B683E5DB4E630DD7899B035",
+    "smartvisualsBoxPlot80F061480C540E2A73667BB882DCF681",
+    "verticalbulletchartD04B6B542D02418C8D14A17761414336",
+    "lipstickbarpro090809DCB6544EFCA14DF7EC7E6748C2"
+  ],
+  "resourcePackages": [
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Icom_Home_LandingPage10068280219074832.svg",
+          "path": "Icom_Home_LandingPage10068280219074832.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icom_Home_LandingPage33997910401360454.svg",
+          "path": "Icom_Home_LandingPage33997910401360454.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icom_Home_LandingPage872313519751431.svg",
+          "path": "Icom_Home_LandingPage872313519751431.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_Decision_Tree6881359780644901.svg",
+          "path": "Icon_Decision_Tree6881359780644901.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_Delay_Analysis8421033805257702.svg",
+          "path": "Icon_Delay_Analysis8421033805257702.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_Key_Influencers11538444919711421.svg",
+          "path": "Icon_Key_Influencers11538444919711421.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_Late_Rate_HeatMap41650814084970855.svg",
+          "path": "Icon_Late_Rate_HeatMap41650814084970855.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_ML_Classification140838884538661.svg",
+          "path": "Icon_ML_Classification140838884538661.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_PredictiveInsights_Derive5803524527570019.svg",
+          "path": "Icon_PredictiveInsights_Derive5803524527570019.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_PredictiveInsights_LateDe7360052969223185.svg",
+          "path": "Icon_PredictiveInsights_LateDe7360052969223185.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_Regression_Serived_Operat13528992512917282.svg",
+          "path": "Icon_Regression_Serived_Operat13528992512917282.svg",
+          "type": "Image"
+        },
+        {
+          "name": "Icon_Sales_Volume_Risk018498289930332534.svg",
+          "path": "Icon_Sales_Volume_Risk018498289930332534.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ModelPerformance_Dropdown12720998948445994.png",
+          "path": "ModelPerformance_Dropdown12720998948445994.png",
+          "type": "Image"
+        },
+        {
+          "name": "ModelPerformance_Dropdown9388961829564498.png",
+          "path": "ModelPerformance_Dropdown9388961829564498.png",
+          "type": "Image"
+        },
+        {
+          "name": "Picture911734663481764485.png",
+          "path": "Picture911734663481764485.png",
+          "type": "Image"
+        },
+        {
+          "name": "PredictiveInsight_Dropdown9149250699855899.png",
+          "path": "PredictiveInsight_Dropdown9149250699855899.png",
+          "type": "Image"
+        },
+        {
+          "name": "Slide3438721757255929.PNG",
+          "path": "Slide3438721757255929.PNG",
+          "type": "Image"
+        },
+        {
+          "name": "Slide518032584825140707.PNG",
+          "path": "Slide518032584825140707.PNG",
+          "type": "Image"
+        },
+        {
+          "name": "Slide638298114659667626.PNG",
+          "path": "Slide638298114659667626.PNG",
+          "type": "Image"
+        },
+        {
+          "name": "Slide66426350678178895.PNG",
+          "path": "Slide66426350678178895.PNG",
+          "type": "Image"
+        },
+        {
+          "name": "Slide68381448909811618.PNG",
+          "path": "Slide68381448909811618.PNG",
+          "type": "Image"
+        }
+      ]
+    },
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY26SU07",
+          "path": "BaseThemes/CY26SU07.json",
+          "type": "BaseTheme"
+        },
+        {
+          "name": "Storm",
+          "path": "BuiltInThemes/Storm.json",
+          "type": "CustomTheme"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  },
+  "linguisticSchemaSyncVersion": 0
+}

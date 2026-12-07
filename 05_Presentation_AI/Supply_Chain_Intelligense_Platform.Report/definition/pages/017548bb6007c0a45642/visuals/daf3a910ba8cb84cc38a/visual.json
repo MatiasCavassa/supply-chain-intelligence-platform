@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "daf3a910ba8cb84cc38a",
+  "position": {
+    "x": 10,
+    "y": 63,
+    "z": 2000,
+    "height": 621.316348195329,
+    "width": 1245,
+    "tabOrder": 12000
+  },
+  "visualGroup": {
+    "displayName": "LateRateHeatmap",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "88f6020c9a3a9cbe72d9",
+  "position": {
+    "x": 21,
+    "y": 0,
+    "z": 0,
+    "height": 692,
+    "width": 1240,
+    "tabOrder": 3000
+  },
+  "visualGroup": {
+    "displayName": "Regression Operational Cost",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

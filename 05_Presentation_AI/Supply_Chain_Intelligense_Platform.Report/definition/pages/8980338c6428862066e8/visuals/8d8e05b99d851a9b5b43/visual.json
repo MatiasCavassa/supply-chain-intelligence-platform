@@ -1,0 +1,408 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "8d8e05b99d851a9b5b43",
+  "position": {
+    "x": 904.11677796820527,
+    "y": 26.627267891968561,
+    "z": 1,
+    "height": 197.28384847231251,
+    "width": 308.63424147509016
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Hierarchy": "Market Hierarchy"
+                    }
+                  },
+                  "Level": "Market"
+                }
+              },
+              "queryRef": "gold_dim_geography.Market Hierarchy.Market",
+              "nativeQueryRef": "Market Hierarchy Market",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Hierarchy": "Market Hierarchy"
+                    }
+                  },
+                  "Level": "Order_Region"
+                }
+              },
+              "queryRef": "gold_dim_geography.Market Hierarchy.Order_Region",
+              "nativeQueryRef": "Market Hierarchy Order_Region",
+              "active": false
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Hierarchy": "Market Hierarchy"
+                    }
+                  },
+                  "Level": "Order_Country"
+                }
+              },
+              "queryRef": "gold_dim_geography.Market Hierarchy.Order_Country",
+              "nativeQueryRef": "Market Hierarchy Order_Country",
+              "active": false
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Hierarchy": "Market Hierarchy"
+                    }
+                  },
+                  "Level": "Order_State"
+                }
+              },
+              "queryRef": "gold_dim_geography.Market Hierarchy.Order_State",
+              "nativeQueryRef": "Market Hierarchy Order_State",
+              "active": false
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "gold_dim_geography"
+                        }
+                      },
+                      "Hierarchy": "Market Hierarchy"
+                    }
+                  },
+                  "Level": "Order_City"
+                }
+              },
+              "queryRef": "gold_dim_geography.Market Hierarchy.Order_City",
+              "nativeQueryRef": "Market Hierarchy Order_City",
+              "active": false
+            }
+          ]
+        }
+      }
+    },
+    "expansionStates": [
+      {
+        "roles": [
+          "Values"
+        ],
+        "levels": [
+          {
+            "queryRefs": [
+              "gold_dim_geography.Market Hierarchy.Market"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold_dim_geography"
+                    }
+                  },
+                  "Property": "Market"
+                }
+              }
+            ],
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "gold_dim_geography.Market Hierarchy.Order_Region"
+            ],
+            "isCollapsed": true,
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "gold_dim_geography.Market Hierarchy.Order_Country"
+            ],
+            "isCollapsed": true
+          },
+          {
+            "queryRefs": [
+              "gold_dim_geography.Market Hierarchy.Order_State"
+            ],
+            "isCollapsed": true
+          },
+          {
+            "queryRefs": [
+              "gold_dim_geography.Market Hierarchy.Order_City"
+            ],
+            "isCollapsed": true
+          }
+        ],
+        "root": {}
+      }
+    ],
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Basic'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "filter": {
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "g",
+                    "Entity": "gold_dim_geography",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "In": {
+                        "Expressions": [
+                          {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "g"
+                                }
+                              },
+                              "Property": "Market"
+                            }
+                          }
+                        ],
+                        "Values": [
+                          [
+                            {
+                              "Literal": {
+                                "Value": "'Africa'"
+                              }
+                            }
+                          ]
+                        ]
+                      }
+                    },
+                    "Annotations": {
+                      "filterExpressionMetadata": {
+                        "expressions": [
+                          {
+                            "HierarchyLevel": {
+                              "Expression": {
+                                "Hierarchy": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Entity": "gold_dim_geography"
+                                    }
+                                  },
+                                  "Hierarchy": "Market Hierarchy"
+                                }
+                              },
+                              "Level": "Market"
+                            }
+                          }
+                        ],
+                        "decomposedIdentities": {
+                          "values": [
+                            [
+                              {
+                                "0": [
+                                  {
+                                    "Literal": {
+                                      "Value": "'Africa'"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          ],
+                          "columns": [
+                            {
+                              "value": {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Entity": "gold_dim_geography"
+                                    }
+                                  },
+                                  "Property": "Market"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "valueMap": [
+                          {
+                            "0": "Africa"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6584bc322e171ec09112",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "gold_dim_geography"
+                  }
+                },
+                "Hierarchy": "Market Hierarchy"
+              }
+            },
+            "Level": "Market"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "dc76243eb0feb88831b6",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "gold_dim_geography"
+                  }
+                },
+                "Hierarchy": "Market Hierarchy"
+              }
+            },
+            "Level": "Order_Region"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "c5e1b2be7908436486bf",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "gold_dim_geography"
+                  }
+                },
+                "Hierarchy": "Market Hierarchy"
+              }
+            },
+            "Level": "Order_Country"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "451f78a4fa21d40f7899",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "gold_dim_geography"
+                  }
+                },
+                "Hierarchy": "Market Hierarchy"
+              }
+            },
+            "Level": "Order_State"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "3a227f20cef31d1a8087",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "gold_dim_geography"
+                  }
+                },
+                "Hierarchy": "Market Hierarchy"
+              }
+            },
+            "Level": "Order_City"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "7b52a3bfdac0980fe20e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_measures"
+              }
+            },
+            "Property": "Total Sales (Net)"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User"
+      }
+    ]
+  }
+}
